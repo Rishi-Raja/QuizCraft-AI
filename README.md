@@ -1,4 +1,4 @@
-# QuizForge
+# QuizCraft_AI
 
 An AI-powered MCQ test generator built with React and Express.
 
